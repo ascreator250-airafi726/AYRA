@@ -1,0 +1,8 @@
+{
+  "name": "AYRA AI",
+  "description": "Smart Personal Female AI Voice Assistant in Bengali, Sylheti, and English with OpenRouter, Cartesia, ElevenLabs, live lip-sync, floating orb, and Android device control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

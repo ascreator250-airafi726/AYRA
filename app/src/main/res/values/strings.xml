@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AYRA AI</string>
+    <string name="accessibility_service_description">AYRA AI ভয়েস কমান্ডের মাধ্যমে নেভিগেশন ও ডিভাইস কন্ট্রোল সহায়তা প্রদান করে।</string>
+    <string name="notification_channel_orb">AYRA AI Floating Assistant</string>
+    <string name="notification_orb_title">AYRA AI সক্রিয় আছে</string>
+    <string name="notification_orb_text">ফ্লোটিং অর্ব চালু রয়েছে — কথা বলতে ট্যাপ করুন।</string>
+</resources>
